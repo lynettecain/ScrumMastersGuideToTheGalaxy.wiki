@@ -1,0 +1,1 @@
+Welcome to the ScrumMastersGuideToTheGalaxy wiki! Our goal is to first describe what a Shu Scrum Master needs to know by Friday, 10/7/16. 
